@@ -20,7 +20,7 @@ export const weatherAgent = new Agent({
 
       Use the weatherTool to fetch current weather data.
 `,
-  model: 'openai/gpt-4o',
+  model: 'openrouter/openai/gpt-4o-mini',
   tools: { weatherTool },
   scorers: {
     toolCallAppropriateness: {
